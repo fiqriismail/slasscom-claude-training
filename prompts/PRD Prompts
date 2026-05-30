@@ -1,0 +1,33 @@
+All the prompts for creating a PRD 
+
+1. I have an idea of creating a Project Management tool. To start with this will be a web based project. Lets go through brainstorming this and create a PRD
+2. Lets go ahead with your recommendation. 
+
+Audience and positioning - Small business generally 
+Size of the team - 1-10
+The Wedge - Keep your recommendations, I would prefer a competitive price and better user experience. 
+Scope - Yes are commercial product that supports subriptions (FREE, Starter and RPO)
+Rough Time Line - 2months with 4 developers 
+Pain Points - a and b
+
+3. Q: Which task views should v1 ship with? (This drives most of the dev effort)
+A: Lets start with list with board (kanban) and later plan to add a calendar
+
+Q: What's the main difference between your FREE, Starter, and Pro tiers?
+A: Number of projects/tasks
+
+Q: Pick the ONE differentiating feature worth building in v1 beyond the basics
+A: Keep v1 pure — basics done excellently
+
+Q: Which integrations matter most for launch? (Select all that apply)
+A: Email notifications is ok, calendar sync can added later
+
+4. Q: Tech stack — how should the PRD treat this?
+A: Lets not decide the tech stack, i need to answer what and why only.
+
+Q: How should users sign in?
+A: Email/password only
+
+Q: What's the PRIMARY success metric for v1?
+A: Signups / top-of-funnel growth
+
